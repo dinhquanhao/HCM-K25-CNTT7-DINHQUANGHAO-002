@@ -55,7 +55,7 @@ insert into Product (product_id, product_name, price, status, category_id) value
 ('P004', 'Cold Brew', '50000.00', 'Out of Stock', 'C01'),
 ('P005', 'Croissant', '30000.00', 'Available', 'C03');
 
-insert into Oders (oder_id, oder_date, tatol_amount, customer_name) value
+insert into Oders (oder_id, oder_date, total_amount, customer_name) value
 ('1', '2025-01-01 08:30:00', '80000.00', 'Mr.An'),
 ('2', '2025-01-01 09:15:00', '45000.00', 'Ms.Hoa'),
 ('3', '2025-01-02 14:00:00', '140000.00', 'Mr.Binh'),
